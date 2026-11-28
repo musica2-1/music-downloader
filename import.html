@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <title>Importar lista — Auto Music Downloader</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 40px 16px;
+      background: #0c0c0c;
+      color: #fff;
+      font: 14px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      justify-content: center;
+    }
+    .card {
+      width: 100%;
+      max-width: 520px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 16px;
+      padding: 24px;
+    }
+    h1 { font-size: 18px; margin: 0 0 4px; color: rgb(21, 161, 139); }
+    h1 .ver { font-size: 11px; font-weight: 400; color: #71717a; margin-left: 4px; }
+    .sub { color: #71717a; font-size: 12px; margin: 0 0 14px; }
+    #status {
+      margin: 0 0 14px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      font-size: 13px;
+      background: rgba(255, 255, 255, 0.04);
+      color: #d4d4d8;
+      white-space: pre-line;
+    }
+    #status.ok { background: rgba(52, 211, 153, 0.1); color: #34d399; }
+    #status.err { background: rgba(248, 113, 113, 0.1); color: #f87171; }
+    #drop {
+      border: 1px dashed rgba(255, 255, 255, 0.2);
+      border-radius: 12px;
+      padding: 28px 16px;
+      text-align: center;
+      color: #a1a1aa;
+    }
+    #drop.over {
+      border-color: rgb(21, 161, 139);
+      background: rgba(21, 161, 139, 0.08);
+      color: #fff;
+    }
+    #pick {
+      margin-top: 12px;
+      border: 0;
+      border-radius: 10px;
+      padding: 10px 16px;
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      background: rgb(21, 161, 139);
+      color: #fff;
+    }
+    .closeLink {
+      display: inline-block;
+      margin-top: 12px;
+      color: #71717a;
+      font-size: 12px;
+      text-decoration: underline;
+      cursor: pointer;
+    }
+    #existing { color: #d4d4d8; font-size: 12px; margin-top: 14px; }
+    .hint { color: #71717a; font-size: 12px; margin-top: 10px; }
+    .hint b { color: #a1a1aa; }
+    code { background: rgba(255, 255, 255, 0.06); border-radius: 4px; padding: 1px 5px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Importar lista de nomes <span class="ver">v1.1</span></h1>
+    <p class="sub">Arquivo <code>.txt</code> com um nome por linha.</p>
+    <div id="status"></div>
+    <div id="drop">
+      Arraste o arquivo .txt aqui
+      <br>
+      <button id="pick">Escolher arquivo .txt</button>
+    </div>
+    <input type="file" id="file" accept=".txt,text/plain" hidden>
+    <div id="result"></div>
+    <div id="existing"></div>
+    <p class="hint">
+      Depois de importar, volte para a aba do site, abra o popup da extensão e clique em
+      <b>Iniciar</b>. Pode fechar esta aba.
+    </p>
+  </div>
+  <script src="import.js"></script>
+</body>
+</html>

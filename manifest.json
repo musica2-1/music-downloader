@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Auto Music Downloader",
+  "version": "1.1.0",
+  "description": "Lê uma lista de nomes (.txt) e automatiza: busca, primeiro 'Descargar', FLAC, espera a conclusão, 10s e 'Seguir descargando', repetindo com o próximo nome.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "auto-music-downloader@lucas.local",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["storage"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_title": "Auto Music Downloader",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "48": "icons/icon-48.png",
+      "96": "icons/icon-96.png"
+    }
+  },
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": false
+    }
+  ]
+}
