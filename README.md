@@ -1,13 +1,6 @@
 # Auto Music Downloader (extensão Firefox)
 
-Pega um arquivo `.txt` com vários nomes (um por linha) e automatiza, para cada nome:
-
-1. Preenche o campo de busca e clica em **Buscar**
-2. Clica no primeiro botão **Descargar** dos resultados
-3. Na página `/download`, clica na opção **FLAC**
-4. Fica verificando até aparecer o ícone de conclusão (circle-check-big)
-5. Espera **10 segundos** e clica em **Seguir descargando**
-6. Repete tudo com o próximo nome da lista
+Pega um arquivo `.txt` os nomes das musicas
 
 ## Instalação (add-on temporário)
 
@@ -21,7 +14,7 @@ Pega um arquivo `.txt` com vários nomes (um por linha) e automatiza, para cada 
 
 ## Uso
 
-1. Abra o site de downloads **na página de busca** (a que tem o campo `Buscar artista, canción...`)
+1. Abra o site https://flacdownloader.com/ **na página de busca** (a que tem o campo `Buscar artista, canción...`)
 2. Clique no ícone da extensão
 3. Importe o `.txt` de uma das duas formas:
    - **Clique em "Escolher arquivo .txt"** — abre a página de importação numa aba (o Firefox fecha o popup quando a janela nativa de arquivos abre, então a leitura do .txt acontece nessa aba; depois é só fechá-la)
