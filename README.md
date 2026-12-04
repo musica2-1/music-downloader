@@ -16,7 +16,7 @@ Pega um arquivo `.txt` os nomes das musicas
 
 1. Abra o site https://flacdownloader.com/ **na página de busca** (a que tem o campo `Buscar artista, canción...`)
 2. Clique no ícone da extensão
-3. Importe o `.txt` de uma das duas formas:
+3. Importe o `.txt` de uma das duas formas https://www.chosic.com//spotify-playlist-exporter/ :
    - **Clique em "Escolher arquivo .txt"** — abre a página de importação numa aba (o Firefox fecha o popup quando a janela nativa de arquivos abre, então a leitura do .txt acontece nessa aba; depois é só fechá-la)
    - **Arraste o arquivo direto no popup** — também funciona, sem abrir aba
 4. Volte para a aba do site e clique em **Iniciar**
